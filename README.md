@@ -1,4 +1,4 @@
-# Date Management – Sasin 254 Hoàng Diệu 2
+# Date Management – restaurant
 
 Ứng dụng MVP quản lý danh mục sản phẩm, import phiếu đặt hàng Excel, tính hạn sử dụng theo số giờ kể từ thời điểm nhận hàng và in nhiều phiếu date trên giấy A4.
 
