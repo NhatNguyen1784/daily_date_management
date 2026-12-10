@@ -5,10 +5,16 @@ import {
   CalendarClock, Trash2, Pencil, X, Save, Eye
 } from "lucide-react";
 
+const API_BASE_URL = import.meta.env.VITE_API_URL || "";
+
 const api = async (url, options = {}) => {
-  const res = await fetch(url, options);
+  const res = await fetch(`${API_BASE_URL}${url}`, options);
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data.message || "Có lỗi xảy ra.");
+
+  if (!res.ok) {
+    throw new Error(data.message || "Có lỗi xảy ra.");
+  }
+
   return data;
 };
 const fmt = (value) => value ? new Date(value).toLocaleString("vi-VN", { dateStyle: "short", timeStyle: "short" }) : "—";
